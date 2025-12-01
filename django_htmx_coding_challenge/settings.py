@@ -113,6 +113,10 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 AUTH_USER_MODEL = 'accounts_app.User'
 
+AUTHENTICATION_BACKENDS = [
+    'accounts_app.backends.EmailBackend',
+]
+
 LOGIN_URL = '/sign-in'
 LOGOUT_REDIRECT_URL = '/sign-in'
 
